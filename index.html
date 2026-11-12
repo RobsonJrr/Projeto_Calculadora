@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1c1c1e">
+  <title>Calculadora</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="calc" aria-label="Calculadora">
+    <!-- <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="menu" aria-label="Abrir mais funções">☰</button> -->
+
+    <div class="display" aria-live="polite">
+      <div class="expr" id="expr"></div>
+      <div class="result" id="result">0</div>
+    </div>
+
+    <div class="keys-wrap">
+      <div class="keys" id="keys">
+        <button class="op" data-action="clear">AC</button>
+        <button class="op" data-action="backspace" aria-label="Apagar">⌫</button>
+        <button class="op" data-action="sign" aria-label="Inverter sinal">±</button>
+        <button class="op" data-op="÷" aria-label="Dividir">÷</button>
+
+        <button class="num" data-digit="7">7</button>
+        <button class="num" data-digit="8">8</button>
+        <button class="num" data-digit="9">9</button>
+        <button class="op" data-op="×" aria-label="Multiplicar">×</button>
+
+        <button class="num" data-digit="4">4</button>
+        <button class="num" data-digit="5">5</button>
+        <button class="num" data-digit="6">6</button>
+        <button class="op" data-op="−" aria-label="Subtrair">−</button>
+
+        <button class="num" data-digit="1">1</button>
+        <button class="num" data-digit="2">2</button>
+        <button class="num" data-digit="3">3</button>
+        <button class="op" data-op="+" aria-label="Somar">+</button>
+
+        <button class="num key-zero" data-digit="0">0</button>
+        <button class="num" data-action="decimal" aria-label="Vírgula">,</button>
+        <button class="num eq" data-action="equals" aria-label="Igual">=</button>
+      </div>
+
+      <!-- Menu oculto: aparece ao pressionar o botão ☰ 
+      <section class="menu" id="menu" aria-label="Mais funções" inert>
+        <h2>Funções</h2>
+        <div class="fn-row">
+          <button class="fn" data-fn="sqrt" aria-label="Raiz quadrada">√</button>
+          <button class="fn" data-fn="percent" aria-label="Porcentagem">%</button>
+          <button class="fn" data-fn="square" aria-label="Elevar ao quadrado">x²</button>
+        </div>
+
+        <h2>Converter medidas</h2>
+        <div class="convert">
+          <select id="category" aria-label="Tipo de medida">
+            <option value="comprimento">Comprimento</option>
+            <option value="massa">Massa</option>
+            <option value="temperatura">Temperatura</option>
+            <option value="volume">Volume</option>
+          </select>
+          <div class="pair">
+            <select id="from" aria-label="De"></select>
+            <span aria-hidden="true">→</span>
+            <select id="to" aria-label="Para"></select>
+          </div>
+          <button class="convert-btn" id="convertBtn">Converter valor do visor</button>
+        </div>
+      </section> -->
+    </div>
+  </main>
+
+  <script src="/js/script.js"></script>
+</body>
+</html>
